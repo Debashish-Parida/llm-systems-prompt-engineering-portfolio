@@ -28,13 +28,11 @@ The objectives of this section are to:
 
 # Documents
 
-| Document                               | Description                               
------------------------------------------|------------------------------------------------------------- 
-| **00.01.01 Why This Portfolio Exists** | Explains the motivation and purpose behind creating this portfolio.
-
-| **00.01.02 Portfolio Overview**        | Provides a high-level overview of the repository, its structure, and its long-term objectives.
-
-| **00.01.03 Learning Journey**          | Documents my continuous learning approach, growth strategy, and commitment to becoming an AI Engineer. 
+| Document                               | Description                                                                                            |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------ |
+| **00.01.01 Why This Portfolio Exists** | Explains the motivation and purpose behind creating this portfolio.                                    |
+| **00.01.02 Portfolio Overview**        | Provides a high-level overview of the repository, its structure, and its long-term objectives.         |
+| **00.01.03 Learning Journey**          | Documents my continuous learning approach, growth strategy, and commitment to becoming an AI Engineer. |
 
 ---
 
